@@ -8,6 +8,12 @@
 
 - Twitch 直播频道：`/twitch/live/:login`
 - 微博用户：`/weibo/user/:uid`
+- Steam 游戏新闻：`/steam/news/:appid/:language?`
+  - 示例：`/steam/news/958260`（默认 english）
+  - 中文：`/steam/news/958260/schinese`
+  - 可选 `?limit=20`，默认 100 条，最多 100 条
+
+Steam 路由基于 [RSSHub 的 Steam News 路由](https://github.com/DIYgod/RSSHub/blob/master/lib/routes/steam/news.ts) 改写。
 
 ## 访问保护
 
